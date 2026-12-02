@@ -1,0 +1,5 @@
+run/
+__pycache__/
+*.lock
+*.tmp
+.DS_Store

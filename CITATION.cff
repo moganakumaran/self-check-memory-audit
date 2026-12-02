@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the paper."
+title: "When the Self-Check Writes the Memory: An Attempt-Matched, Dual-Label Audit of Episodic Repair Memory for a Text-to-SQL Agent"
+authors:
+  - family-names: Sivaraman
+    given-names: Mogana Kumaran
+    affiliation: Independent Researcher
+type: software
+repository-code: "https://github.com/moganakumaran/self-check-memory-audit"
+license: MIT
+date-released: 2026-12-01

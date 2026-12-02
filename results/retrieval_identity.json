@@ -1,0 +1,44 @@
+{
+ "A4_store_sizes": {
+  "run1": 22,
+  "run2": 17,
+  "run3": 16,
+  "run4": 19
+ },
+ "A4_store_distinct_qids": {
+  "run1": 22,
+  "run2": 17,
+  "run3": 16,
+  "run4": 19
+ },
+ "A4_same_task_retrieval": {
+  "eligible": 74,
+  "upper": 74,
+  "lower": 57,
+  "first_upper": 74
+ },
+ "A4_clean51_by_own_episode (traj, A4 pass, A0 pass)": {
+  "no_own_episode": [
+   145,
+   39,
+   39
+  ],
+  "own_episode_in_store": [
+   59,
+   10,
+   14
+  ]
+ },
+ "A1_partner_retrieval_all100pairs": {
+  "eligible": 100,
+  "upper": 100,
+  "lower": 38,
+  "first_upper": 83
+ },
+ "A1_partner_retrieval_primary": {
+  "eligible": 99,
+  "upper": 99,
+  "lower": 37,
+  "first_upper": 82
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "episodes": 100,
+ "precision_original": 23,
+ "with_corrected_label(full-file basis, run-time)": 62,
+ "precision_corrected_fullbasis": 20,
+ "precision_original_on_corrected_subset": 17,
+ "kind_x_correct_original": {
+  "verifier-reject|incorrect": 67,
+  "verifier-reject|correct": 18,
+  "exec-error|incorrect": 10,
+  "exec-error|correct": 5
+ },
+ "paired_episode_correct": {
+  "trajectories": 23,
+  "tasks": 14,
+  "A1_pass": 0.43478260869565216,
+  "A0_pass_same_run": 0.43478260869565216
+ },
+ "paired_episode_incorrect": {
+  "trajectories": 76,
+  "tasks": 36,
+  "A1_pass": 0.4473684210526316,
+  "A0_pass_same_run": 0.5394736842105263
+ }
+}
